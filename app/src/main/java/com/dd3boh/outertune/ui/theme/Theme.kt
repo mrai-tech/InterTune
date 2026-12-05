@@ -36,7 +36,9 @@ import com.google.material.color.scheme.SchemeTonalSpot
 import com.google.material.color.score.Score
 
 // TODO: support for custom accent
-val DefaultThemeColor = Color(0xFFED5564)
+// Mrai Red: the app’s own red, same red as Mrai’s p10k prompt (#C62828).
+val MraiRedThemeColor = Color(0xFFC62828)
+val DefaultThemeColor = MraiRedThemeColor
 
 @Composable
 fun OuterTuneTheme(
