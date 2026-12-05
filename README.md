@@ -3,27 +3,27 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/intertune.svg" width="140" height="140" alt="InterTune">
+<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/assets/intertune.svg" width="140" height="140" alt="InterTune">
 
-# InterTune
+# InterTune (mrai)
 
-<sub>InnerTune ∩ OuterTune</sub>
+<sub>InnerTune ∩ OuterTune, rebranded by Mrai</sub>
 
 ### YouTube Music and your own music, in one Android app
 
-[![release](https://img.shields.io/github/v/release/ItzSkyeYT/InterTune?label=release&color=ed5564&labelColor=1b1f24)](https://github.com/ItzSkyeYT/InterTune/releases/latest)
-[![downloads](https://img.shields.io/github/downloads/ItzSkyeYT/InterTune/total?color=ed5564&labelColor=1b1f24)](https://github.com/ItzSkyeYT/InterTune/releases)
+[![release](https://img.shields.io/github/v/release/mrai-tech/InterTune?label=release&color=ed5564&labelColor=1b1f24)](https://github.com/mrai-tech/InterTune/releases/latest)
+[![downloads](https://img.shields.io/github/downloads/mrai-tech/InterTune/total?color=ed5564&labelColor=1b1f24)](https://github.com/mrai-tech/InterTune/releases)
 [![discord](https://img.shields.io/badge/discord-join-5865f2?logo=discord&logoColor=white&labelColor=1b1f24)](https://discord.gg/68jmqhMjXk)
 [![donors](https://img.shields.io/badge/donors-thank%20you-ed5564?labelColor=1b1f24)](#donors)
 [![translated](https://hosted.weblate.org/widget/intertune/strings/svg-badge.svg)](https://hosted.weblate.org/engage/intertune/)
-[![licence](https://img.shields.io/badge/licence-GPL--3.0-ed5564?labelColor=1b1f24)](https://github.com/ItzSkyeYT/InterTune/tree/visionos-fix/LICENSE)
+[![licence](https://img.shields.io/badge/licence-GPL--3.0-ed5564?labelColor=1b1f24)](https://github.com/mrai-tech/InterTune/tree/visionos-fix/LICENSE)
 [![keep android open](https://img.shields.io/badge/keep%20android-open-c62828?labelColor=1b1f24)](https://keepandroidopen.org/)
 
-[Website](https://intertune.app) · [Download](#download) · [Features](#features) · [Good to know](#good-to-know) · [Roadmap](#roadmap) · [Wiki](https://github.com/ItzSkyeYT/InterTune/wiki) · [Discord](https://discord.gg/68jmqhMjXk) · [Contributors](#contributors) · [Donors](#donors)
+[Website](https://intertune.app) · [Download](#download) · [Features](#features) · [Good to know](#good-to-know) · [Roadmap](#roadmap) · [Wiki](https://github.com/mrai-tech/InterTune/wiki) · [Discord](https://discord.gg/68jmqhMjXk) · [Contributors](#contributors) · [Donors](#donors)
 
 </div>
 
-InterTune is a free, open-source YouTube Music client for Android, forked from [OuterTune](https://github.com/OuterTune/OuterTune) (which came from [InnerTune](https://github.com/z-huang/InnerTune)). It plays YouTube Music and the music on your phone in one queue, works out recommendations on the phone from what you skip and like, casts to Chromecast, FCast, DLNA and AirPlay, lets friends listen together, shows synced lyrics, recognises songs and works in Android Auto. No ads, no tracking, no account needed.
+InterTune (mrai) is a free, open-source YouTube Music client for Android, by Mrai. It is forked from [InterTune](https://github.com/mrai-tech/InterTune), which came from [OuterTune](https://github.com/OuterTune/OuterTune) (which came from [InnerTune](https://github.com/z-huang/InnerTune)). It plays YouTube Music and the music on your phone in one queue, works out recommendations on the phone from what you skip and like, casts to Chromecast, FCast, DLNA and AirPlay, lets friends listen together, shows synced lyrics, recognises songs and works in Android Auto. No ads, no tracking, no account needed.
 
 > **Warning:** the "InterTune" apps on Google Play and on other APK sites are not this one: they are other companies' apps, with ads. Get InterTune only from this page, Obtainium, F-Droid, Orion Store or OpenAPK.
 
@@ -31,11 +31,11 @@ InterTune is a free, open-source YouTube Music client for Android, forked from [
 
 <div align="center">
 
-[<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/badge_github.png" alt="Get it on GitHub" height="60">](https://github.com/ItzSkyeYT/InterTune/releases/latest)
-[<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/badge_obtainium.png" alt="Get it on Obtainium" height="60">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.skye.intertune%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FItzSkyeYT%2FInterTune%22%2C%22author%22%3A%22ItzSkyeYT%22%2C%22name%22%3A%22InterTune%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%20%5C%22core-release%5C%22%7D%22%7D)<br>
-[<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/badge_fdroid.svg" alt="Get it on F-Droid" height="60">](https://f-droid.org/packages/dev.skye.intertune/)
+[<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/assets/badge_github.png" alt="Get it on GitHub" height="60">](https://github.com/mrai-tech/InterTune/releases/latest)
+[<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/assets/badge_obtainium.png" alt="Get it on Obtainium" height="60">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.skye.intertune%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FItzSkyeYT%2FInterTune%22%2C%22author%22%3A%22ItzSkyeYT%22%2C%22name%22%3A%22InterTune%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%20%5C%22core-release%5C%22%7D%22%7D)<br>
+[<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/assets/badge_fdroid.svg" alt="Get it on F-Droid" height="60">](https://f-droid.org/packages/dev.skye.intertune/)
 [<img src="https://raw.githubusercontent.com/RookieEnough/Orion-Store/refs/heads/main/assets/orion-badge.png" alt="Get it on Orion Store" height="60">](https://rookieenough.github.io/Orion-Data/redirect.html?id=intertune)
-[<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/badge_openapk.png" alt="Get it on OpenAPK" height="60">](https://www.openapk.net/intertune/dev.skye.intertune/)
+[<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/assets/badge_openapk.png" alt="Get it on OpenAPK" height="60">](https://www.openapk.net/intertune/dev.skye.intertune/)
 
 Android 7.0 or later. Once installed, InterTune can look for new versions and install them all by itself.
 
@@ -74,14 +74,14 @@ On a Samsung, Auto Blocker stops installs as well. Turn it off for the install a
 ## Screenshots
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/01.jpg" width="24%" alt="Home">
-<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/02.jpg" width="24%" alt="Player">
-<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/03.jpg" width="24%" alt="Lyrics">
-<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/04.jpg" width="24%" alt="Library">
-<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/05.jpg" width="24%" alt="Album">
-<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/06.jpg" width="24%" alt="Artist">
-<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/07.jpg" width="24%" alt="Listen together">
-<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/08.jpg" width="24%" alt="Import from another app">
+<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/01.jpg" width="24%" alt="Home">
+<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/02.jpg" width="24%" alt="Player">
+<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/03.jpg" width="24%" alt="Lyrics">
+<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/04.jpg" width="24%" alt="Library">
+<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/05.jpg" width="24%" alt="Album">
+<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/06.jpg" width="24%" alt="Artist">
+<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/07.jpg" width="24%" alt="Listen together">
+<img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/phoneScreenshots/08.jpg" width="24%" alt="Import from another app">
 </div>
 
 ## Features
@@ -197,7 +197,7 @@ On a Samsung, Auto Blocker stops installs as well. Turn it off for the install a
 </tr>
 </table>
 
-Every change in detail, and why this fork exists: [docs/FEATURES.md](https://github.com/ItzSkyeYT/InterTune/blob/visionos-fix/docs/FEATURES.md)
+Every change in detail, and why this fork exists: [docs/FEATURES.md](https://github.com/mrai-tech/InterTune/blob/visionos-fix/docs/FEATURES.md)
 
 ## Good to know
 
@@ -207,15 +207,15 @@ Every change in detail, and why this fork exists: [docs/FEATURES.md](https://git
 - **Songs on your phone** need Android's Music and audio permission (Files and media, or Storage, before Android 13). If they don't show up or don't play, allow it for InterTune in Android's settings, choose your music folders in Settings > Local media > Configure scan locations, and tap Scan.
 - **On Android 13 and newer**, InterTune asks once to show notifications, the first time you start a sleep timer, a download or a room. Without them you don't see the timer's countdown or a download's progress. You can allow them any time in Android's settings.
 - **Last.fm scrobbling stays free** after 1 December 2026. Only Last.fm's similar songs need a paid plan from that day, so similar songs come from YouTube alone.
-- **Why playback breaks in other apps**, and what InterTune does about it: [docs/403.md](https://github.com/ItzSkyeYT/InterTune/blob/visionos-fix/docs/403.md)
+- **Why playback breaks in other apps**, and what InterTune does about it: [docs/403.md](https://github.com/mrai-tech/InterTune/blob/visionos-fix/docs/403.md)
 - **InterTune stands with [Keep Android Open](https://keepandroidopen.org/).** It will not join Google's developer registration, which would tie every Android app to an ID handed to Google.
 - If InterTune is useful to you, a star on this page helps other people find the real one.
 
 ## Roadmap
 
-What's being worked on, roughly in order. `[x]` is done, `[~]` is built and being tested, `[ ]` is still to do. Nothing here has a date, and plans can change. Ideas are welcome in #feature-requests on [Discord](https://discord.gg/68jmqhMjXk) or as a [GitHub issue](https://github.com/ItzSkyeYT/InterTune/issues/new/choose).
+What's being worked on, roughly in order. `[x]` is done, `[~]` is built and being tested, `[ ]` is still to do. Nothing here has a date, and plans can change. Ideas are welcome in #feature-requests on [Discord](https://discord.gg/68jmqhMjXk) or as a [GitHub issue](https://github.com/mrai-tech/InterTune/issues/new/choose).
 
-What 0.13 brought is in [its release notes](https://github.com/ItzSkyeYT/InterTune/releases/tag/v0.13).
+What 0.13 brought is in [its release notes](https://github.com/mrai-tech/InterTune/releases/tag/v0.13).
 
 <details>
 <summary><b>0.14: recommendations rebuilt</b></summary>
@@ -228,8 +228,8 @@ What 0.13 brought is in [its release notes](https://github.com/ItzSkyeYT/InterTu
 `[x]` Similar songs from ListenBrainz, in place of Last.fm\
 `[~]` ListenBrainz's playlists made for you on Home, and its picks in Discover\
 `[ ]` The player's background on one full-screen page, every style and its settings together\
-`[~]` Unison as a lyrics source, with its credit wherever the lyrics show ([#145](https://github.com/ItzSkyeYT/InterTune/issues/145))\
-`[ ]` Album and playlist pages redone: a big cover with its details under it, no cover beside each song, your likes and the most played songs marked, and the page in the cover's colours ([#289](https://github.com/ItzSkyeYT/InterTune/issues/289))
+`[~]` Unison as a lyrics source, with its credit wherever the lyrics show ([#145](https://github.com/mrai-tech/InterTune/issues/145))\
+`[ ]` Album and playlist pages redone: a big cover with its details under it, no cover beside each song, your likes and the most played songs marked, and the page in the cover's colours ([#289](https://github.com/mrai-tech/InterTune/issues/289))
 
 </details>
 
@@ -246,7 +246,7 @@ What 0.13 brought is in [its release notes](https://github.com/ItzSkyeYT/InterTu
 `[x]` A switch to keep Liquid glass's layout, the player and its buttons where they are, drawn without the glass\
 `[ ]` Discord Rich Presence: what you play on your Discord profile, off until you turn it on (it signs in to Discord as you)\
 `[ ]` Connect your devices over your Wi-Fi: a phone, watch, TV or tablet as the remote or the speaker, paired once, off until you turn it on *(after 0.14)*\
-`[ ]` Podcasts from YouTube Music: shows and episodes in search and your library, each episode carrying on where you stopped, and kept out of your recommendations and your Recap *(after 0.14)* ([#354](https://github.com/ItzSkyeYT/InterTune/issues/354))\
+`[ ]` Podcasts from YouTube Music: shows and episodes in search and your library, each episode carrying on where you stopped, and kept out of your recommendations and your Recap *(after 0.14)* ([#354](https://github.com/mrai-tech/InterTune/issues/354))\
 `[ ]` Paste or share a YouTube link to play it as a song and download it *(0.13.5)*\
 `[x]` Speed dial on Home, or Keep listening as before: your pick in Look and feel\
 `[x]` Lyrics in big lines, each singer on their own side, with a menu to fix them or pick where they come from\
@@ -254,19 +254,19 @@ What 0.13 brought is in [its release notes](https://github.com/ItzSkyeYT/InterTu
 `[ ]` Roomier settings, and one page for the services InterTune connects to\
 `[x]` Playlist folders\
 `[x]` Living blur in your own colours for a song, one to five, picked from its cover\
-`[ ]` Music videos ([#96](https://github.com/ItzSkyeYT/InterTune/issues/96))\
+`[ ]` Music videos ([#96](https://github.com/mrai-tech/InterTune/issues/96))\
 `[ ]` Bring your library over from InnerTune, ViMusic, SimpMusic or Kreate\
-`[~]` A thumbs down that YouTube Music hears too, then a Dislike button in the notification ([#171](https://github.com/ItzSkyeYT/InterTune/issues/171))\
+`[~]` A thumbs down that YouTube Music hears too, then a Dislike button in the notification ([#171](https://github.com/mrai-tech/InterTune/issues/171))\
 `[x]` NetEase Cloud Music as a lyrics source, for more word by word lyrics\
 `[x]` Lock a room so no one new can join, even with the code\
 `[~]` Emoji reactions in a room\
-`[ ]` Lyrics translated by AI with your own key, if you turn it on ([#177](https://github.com/ItzSkyeYT/InterTune/issues/177))\
+`[ ]` Lyrics translated by AI with your own key, if you turn it on ([#177](https://github.com/mrai-tech/InterTune/issues/177))\
 `[ ]` A page with every poll, to see or change what you answered\
-`[ ]` Music to a speaker of your choice while a call stays on the phone ([#117](https://github.com/ItzSkyeYT/InterTune/issues/117))\
+`[ ]` Music to a speaker of your choice while a call stays on the phone ([#117](https://github.com/mrai-tech/InterTune/issues/117))\
 `[~]` InterTune's own screen on Chromecasts, with Google Home's Next button working\
 `[~]` Spatial audio for surround recordings, and Strength, Room and Ambience controls\
 `[~]` Similar artists in the Favourite artists mix\
-`[ ]` Tablets: settings in two panes, and the player as a side pane that can show lyrics *(in progress)* ([#140](https://github.com/ItzSkyeYT/InterTune/issues/140))\
+`[ ]` Tablets: settings in two panes, and the player as a side pane that can show lyrics *(in progress)* ([#140](https://github.com/mrai-tech/InterTune/issues/140))\
 `[ ]` A look made for foldable and flip phones *(in progress)*\
 `[ ]` Play or shuffle the whole Quick picks row from its title\
 `[ ]` Your own songs: an artist or genre with & or a comma in its name stays whole
@@ -295,12 +295,12 @@ InterTune is translated on [Weblate](https://hosted.weblate.org/engage/intertune
 
 <a href="https://hosted.weblate.org/engage/intertune/"><img src="https://hosted.weblate.org/widget/intertune/strings/horizontal-auto.svg" alt="Translation status"></a>
 
-Spotted a wrong translation? Fix it on Weblate, or [say so here](https://github.com/ItzSkyeYT/InterTune/issues/new?template=translation_report.yml).
+Spotted a wrong translation? Fix it on Weblate, or [say so here](https://github.com/mrai-tech/InterTune/issues/new?template=translation_report.yml).
 
 ## Building
 
 ```bash
-git clone --recurse-submodules https://github.com/ItzSkyeYT/InterTune.git
+git clone --recurse-submodules https://github.com/mrai-tech/InterTune.git
 cd InterTune
 ./gradlew assembleCoreDebug
 ```
@@ -323,7 +323,7 @@ Thank you so much, everyone, for your support in this growing project!
 
 <p align="center">People whose code is in InterTune. Thank you for building it with me!</p>
 
-<p align="center"><a href="https://github.com/3SSF"><img src="https://github.com/3SSF.png?size=128" width="64" height="64" alt="3SSF"></a><br><b><a href="https://github.com/3SSF">3SSF</a></b><br><sub>The first code from outside: a music note on local songs with no cover (<a href="https://github.com/ItzSkyeYT/InterTune/pull/161">#161</a>) · November 2026</sub></p>
+<p align="center"><a href="https://github.com/3SSF"><img src="https://github.com/3SSF.png?size=128" width="64" height="64" alt="3SSF"></a><br><b><a href="https://github.com/3SSF">3SSF</a></b><br><sub>The first code from outside: a music note on local songs with no cover (<a href="https://github.com/mrai-tech/InterTune/pull/161">#161</a>) · November 2026</sub></p>
 
 <p align="center"><b>Translators</b><br>InterTune speaks your language thanks to everyone translating it on <a href="https://hosted.weblate.org/engage/intertune/">Weblate</a>, and especially <b>Mickaël Binos</b> (French) and <b>Jacek Krewniak</b> (Polish). Thank you!</p>
 
@@ -333,15 +333,15 @@ Thank you so much, everyone, for your support in this growing project!
 
 <p align="center">InterTune is free and has no ads. These people gave something back anyway, and that keeps the project going. It means a lot, <b>thank you!</b></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/donors/dnr.png" width="64" height="64" alt="Dismorphism"><br><b>Dismorphism</b><br><sub>The very first donation · October 2026</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/assets/donors/dnr.png" width="64" height="64" alt="Dismorphism"><br><b>Dismorphism</b><br><sub>The very first donation · October 2026</sub></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/donors/tidie.png" width="64" height="64" alt="Ti-Die"><br><b>Ti-Die</b><br><sub>The first on Ko-fi · November 2026</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/assets/donors/tidie.png" width="64" height="64" alt="Ti-Die"><br><b>Ti-Die</b><br><sub>The first on Ko-fi · November 2026</sub></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/donors/frances.png" width="64" height="64" alt="frances"><br><b>frances</b><br><sub>Gave on Ko-fi · November 2026</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/assets/donors/frances.png" width="64" height="64" alt="frances"><br><b>frances</b><br><sub>Gave on Ko-fi · November 2026</sub></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/donors/geogos.png" width="64" height="64" alt="Geogos"><br><b>Geogos</b><br><sub>The first on PayPal · November 2026</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/assets/donors/geogos.png" width="64" height="64" alt="Geogos"><br><b>Geogos</b><br><sub>The first on PayPal · November 2026</sub></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/donors/tortoulitortontonbbo.png" width="64" height="64" alt="Tortouli (TortonT on bbo)"><br><b>Tortouli (TortonT on bbo)</b><br><sub>Gave on Ko-fi · November 2026</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mrai-tech/InterTune/visionos-fix/assets/donors/tortoulitortontonbbo.png" width="64" height="64" alt="Tortouli (TortonT on bbo)"><br><b>Tortouli (TortonT on bbo)</b><br><sub>Gave on Ko-fi · November 2026</sub></p>
 
 <p align="center"><sub>Some donors chose not to be named here. Thank you to them too.</sub></p>
 
@@ -376,20 +376,20 @@ InterTune stands on a lot of other people's work.
 |---|---|---|
 | [AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) | Kyant0 | Liquid glass (`io.github.kyant0:backdrop`, Apache-2.0) |
 | [SongRec](https://github.com/marin-m/SongRec), through the `songrecfp` crate in [Audile](https://github.com/AudileTeam/Audile) | marin-m, Aleksey Saenko | The Shazam fingerprint behind song recognition, ported to Kotlin (both GPL-3.0) |
-| SADIE, from Google's [Resonance Audio](https://github.com/resonance-audio/resonance-audio) | The University of York's Audio Lab | The ear responses behind spatial audio (Apache-2.0, licence in [docs/hrtf](https://github.com/ItzSkyeYT/InterTune/blob/visionos-fix/docs/hrtf/LICENSE.SADIE)) |
-| [ICU](https://icu.unicode.org) | Unicode | Matching Traditional and Simplified Chinese lyrics (Unicode License v3, notice in [docs/licenses](https://github.com/ItzSkyeYT/InterTune/blob/visionos-fix/docs/licenses/ICU-Unicode-3.0.txt)) |
+| SADIE, from Google's [Resonance Audio](https://github.com/resonance-audio/resonance-audio) | The University of York's Audio Lab | The ear responses behind spatial audio (Apache-2.0, licence in [docs/hrtf](https://github.com/mrai-tech/InterTune/blob/visionos-fix/docs/hrtf/LICENSE.SADIE)) |
+| [ICU](https://icu.unicode.org) | Unicode | Matching Traditional and Simplified Chinese lyrics (Unicode License v3, notice in [docs/licenses](https://github.com/mrai-tech/InterTune/blob/visionos-fix/docs/licenses/ICU-Unicode-3.0.txt)) |
 
 #### People
 
 | Who | For |
 |---|---|
 | [rii2609](https://github.com/rii2609) | The idea for Liquid glass |
-| Everyone who [reports issues](https://github.com/ItzSkyeYT/InterTune/issues) | Finding what needs fixing, as well as great ideas |
+| Everyone who [reports issues](https://github.com/mrai-tech/InterTune/issues) | Finding what needs fixing, as well as great ideas |
 | Everyone translating on [Weblate](https://hosted.weblate.org/engage/intertune/) | InterTune in your language |
 
 ## Licence
 
-GPL-3.0-only. See [LICENSE](https://github.com/ItzSkyeYT/InterTune/tree/visionos-fix/LICENSE).
+GPL-3.0-only. See [LICENSE](https://github.com/mrai-tech/InterTune/tree/visionos-fix/LICENSE).
 
 Sharing your own version of InterTune? Read the [fork rules](docs/FORKS.md) first: they apply before you share a single build. They don't apply to pull requests.
 
