@@ -17,7 +17,7 @@ import java.io.File
 /**
  * The row "Open links in InterTune" (OpenLinks) in Settings and in the search of Settings: where
  * it sits, that it is found by what people type, that its title carries the name of the build it
- * is in (InterTune, InterTune Preview, InterTune Debug) in the row and in the results alike, and
+ * is in (InterTune (mrai), InterTune Preview, InterTune Debug) in the row and in the results alike, and
  * its words in English and in French. SettingsIndexTest holds the row and its entry to each other.
  */
 class OpenLinksSettingsTest {
@@ -146,9 +146,9 @@ class OpenLinksSettingsTest {
     }
 
     @Test
-    fun `each build names itself, so the title reads InterTune, InterTune Preview or InterTune Debug`() {
+    fun `each build names itself, so the title reads InterTune (mrai), InterTune Preview or InterTune Debug`() {
         fun name(folder: String) = Regex("""<string name="app_name">([^<]*)</string>""").find(File("src/$folder/res/values/app_name.xml").readText())!!.groupValues[1]
-        assertEquals("InterTune", name("main"))
+        assertEquals("InterTune (mrai)", name("main"))
         assertEquals("InterTune Preview", name("preview"))
         assertEquals("InterTune Debug", name("debug"))
     }
