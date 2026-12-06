@@ -205,10 +205,10 @@ We recycle translations from upstream, they are pulled periodically. -->
         <item quantity="one">1 minute</item>
         <item quantity="other">%d minutes</item>
     </plurals>
-    <string name="error_no_stream">No stream available</string>
-    <string name="error_no_internet">No network connection</string>
-    <string name="error_timeout">Timeout</string>
-    <string name="error_unknown">Unknown error</string>
+    <string name="error_no_stream">This song can\'t be played right now. Try another one.</string>
+    <string name="error_no_internet">You\'re offline. Check your connection and try again.</string>
+    <string name="error_timeout">That took too long. Check your connection and try again.</string>
+    <string name="error_unknown">Something went wrong. Try again.</string>
 
     <!-- Player action -->
     <string name="action_like">Like</string>

@@ -49,7 +49,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "dev.skye.intertune"
+        applicationId = "com.mrai.intertune"
         minSdk = 24
         targetSdk = 36
         versionCode = 105
@@ -242,7 +242,7 @@ android {
         variant.outputs
             .map { it as com.android.build.gradle.internal.api.BaseVariantOutputImpl }
             .forEach { output ->
-                var outputFileName = "InterTune-${variant.versionName}-${output.baseName}-${output.versionCode}.apk"
+                var outputFileName = "InterTune-mrai-${variant.versionName}-${output.baseName}-${output.versionCode}.apk"
                 output.outputFileName = outputFileName
             }
     }
