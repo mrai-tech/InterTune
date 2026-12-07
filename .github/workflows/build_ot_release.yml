@@ -53,6 +53,7 @@ jobs:
           tag_name: build-${{ env.date_tag }}
           name: "Build ${{ env.date_tag }}"
           draft: true
+          token: ${{ secrets.REL_TOKEN }}
           files: |
             app/build/outputs/apk/core/release/*.apk
             app/build/outputs/apk/full/release/*.apk
