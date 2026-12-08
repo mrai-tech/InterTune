@@ -135,9 +135,9 @@ android {
                 (keystoreProperties["storePassword"] as? String)?.let {
                     storePassword = it
                 }
-                isV1SigningEnabled = true
-                isV2SigningEnabled = true
-                isV3SigningEnabled = true
+                enableV1Signing = true
+                enableV2Signing = true
+                enableV3Signing = true
             }
         }
         // No else branch. It used to create an empty ot_release here, which the release build
